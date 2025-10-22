@@ -1,4 +1,24 @@
-# Base layout template with Gulp, SCSS and Stylelint
-1. Create a repo using this template
-1. Replace `<your_account>` and `<repo_name>` with your Github username and the new repo name
-    - [DEMO LINK](https://<your_account>.github.io/<repo_name>/)
+# Game 2048
+The classic 2048 game, developed in pure JavaScript. Merge tiles with the same numbers to get the 2048 tile!
+    - [DEMO LINK](https://ViktorStupin.github.io/my-js-game/)
+
+# Technologies Used
+ - JavaScript
+ - Gulp
+ - SCSS
+ - Stylelint
+ - Git
+
+ # Getting Started
+  1.Clone the repository:
+  git clone https://github.com/your-username/project-name.git
+
+  cd project-name
+
+  2.Install dependencies:
+
+  npm install or yarn install
+
+  3.Run the project locally:
+
+  npm start or yarn start
