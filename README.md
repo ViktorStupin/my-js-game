@@ -11,7 +11,7 @@ The classic 2048 game, developed in pure JavaScript. Merge tiles with the same n
 
  # Getting Started
   1.Clone the repository:
-  git clone https://github.com/your-username/project-name.git
+  git clone https://github.com/ViktorStupin/my-js-game.git
 
   cd project-name
 
